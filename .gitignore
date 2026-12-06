@@ -19,4 +19,4 @@ code_experiments/**/memory_probe
 code_experiments/**/*_probe
 
 # OS & editor noise
-.DS_Store
+.DS_Storemanuscript/
