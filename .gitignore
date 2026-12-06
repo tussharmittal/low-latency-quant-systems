@@ -1,0 +1,22 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Compiled C/C++ shared libraries, executables, and assembly dumps
+*.so
+*.dylib
+*.dll
+*.o
+*.a
+*.s
+code_experiments/**/memory_probe
+code_experiments/**/*_probe
+
+# OS & editor noise
+.DS_Store
